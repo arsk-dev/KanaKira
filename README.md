@@ -23,7 +23,7 @@ the Katakana character and its pronunciation in one beautiful, easy-to-read font
 **Option A: Download Pre-built Font (Recommended)**
 
 Download the latest `KanaKiraSans-*.zip` from
-the [Releases Page](https://github.com/satoi8080/KanaKira/releases) - no build required!
+the [Releases Page](https://github.com/arsk-dev/KanaKira/releases) - no build required!
 Unzip it to get `KanaKiraSans-Regular.ttf` alongside `OFL.txt`, the font's license.
 
 ### Step 2: Install the Font
@@ -71,7 +71,7 @@ Build the font from source (it's easier than it sounds!):
 
 1. Clone and setup:
    ```bash
-   git clone https://github.com/satoi8080/KanaKira.git
+   git clone https://github.com/arsk-dev/KanaKira.git
    cd KanaKira
    uv sync
    ```
@@ -137,8 +137,8 @@ This repository is licensed in two parts:
 
 ## 🤝 Contributing & Support
 
-- **Found a bug?** [Open an issue](https://github.com/satoi8080/KanaKira/issues)
-- **Have ideas?** [Start a discussion](https://github.com/satoi8080/KanaKira/discussions)
+- **Found a bug?** [Open an issue](https://github.com/arsk-dev/KanaKira/issues)
+- **Have ideas?** [Start a discussion](https://github.com/arsk-dev/KanaKira/discussions)
 - **Want to contribute?** Pull requests welcome!
 
 ---

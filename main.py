@@ -564,7 +564,7 @@ def build_font() -> None:
         name.setName("Regular", 17, pid, eid, lid)
 
         copyright_text = (
-            "Copyright 2025 Akira (https://github.com/satoi8080/KanaKira). "
+            "Copyright 2025 Akira (https://github.com/arsk-dev/KanaKira). "
             "Portions Copyright 2022 The Noto Project Authors "
             "(https://github.com/notofonts/latin-greek-cyrillic). "
             "Portions Copyright 2014-2021 Adobe (http://www.adobe.com/), "
@@ -587,7 +587,7 @@ def build_font() -> None:
         )
         name.setName(description_text, 10, pid, eid, lid)
 
-        vendor_url = "https://github.com/satoi8080/KanaKira"
+        vendor_url = "https://github.com/arsk-dev/KanaKira"
         name.setName(vendor_url, 11, pid, eid, lid)
 
         license_description = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at https://openfontlicense.org"
